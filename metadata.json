@@ -1,0 +1,5 @@
+{
+  "name": "OpenClaw Admin Dashboard",
+  "description": "A comprehensive administrative interface for managing OpenClaw, the self-hosted multi-channel AI gateway. Configure Nextcloud Talk integration, manage Docker deployments, and interact with an AI assistant to streamline your gateway setup.",
+  "requestFramePermissions": []
+}
